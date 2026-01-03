@@ -1,0 +1,96 @@
+/* Quitar estilos raros del navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Fondo general */
+body {
+  background-color: #0f0f0f;
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Contenedor principal */
+.contenedor {
+  display: flex;
+  width: 900px;
+  height: 500px;
+}
+
+/* Parte izquierda */
+.izquierda {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Imagen falsa (decoración) */
+.imagen {
+  width: 300px;
+  height: 400px;
+  background: linear-gradient(135deg, #ff00cc, #3333ff);
+  border-radius: 20px;
+}
+
+/* Parte derecha */
+.derecha {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Logo */
+.logo {
+  font-family: cursive;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  background-color: #1e1e1e;
+  color: white;
+}
+
+/* Botón */
+button {
+  padding: 12px;
+  background-color: #4b5cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3a49d9;
+}
+
+/* Textos */
+.olvido {
+  font-size: 14px;
+  color: #9aa4ff;
+  cursor: pointer;
+}
+
+.registro {
+  font-size: 14px;
+}
+
+.registro span {
+  color: #4b5cff;
+  cursor: pointer;
+}
